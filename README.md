@@ -5,7 +5,7 @@ All 18 pages are built and linked: Home, About Us, six service pages, Our Fleet,
 ## Launch checklist
 
 1. Add the logo, phone, email, office address and social links (see Content to confirm).
-2. Set `quoteUrl`, `contactEndpoint`, `newsletterEndpoint` and `siteUrl` in `assets/js/main.js`.
+2. Set `quoteUrl`, `contactEndpoint`, `newsletterEndpoint` and `siteUrl` in `asset/js/main.js`.
 3. Confirm which coach types the company runs and remove any others (see Our Fleet).
 4. Get client approval for the text, then add real reviews, team members, credentials and photos.
 5. Replace `www.YOUR-DOMAIN.com` with the real domain in every page head and in the two files inside `launch/`. Then remove the `AT LAUNCH` comment marks around the canonical and `og:url` tags, and turn `og:image` and the breadcrumb `item` links into full web addresses.
@@ -51,22 +51,22 @@ Bootstrap 5.3.x, HTML5, CSS3, vanilla JavaScript. No jQuery and no build step.
                                Articles. All six share one layout: hero, key points, contents list, article,
                                share buttons, sources, more articles, FAQs, quote panel.
     launch/                    sitemap.xml and robots.txt templates for the final domain
-    assets/css/pages.css       styles for inner pages (loads last, not needed on the homepage)
-    assets/css/style.css       design tokens and section styles (all classes start with phx-)
-    assets/css/experience.css  film hero, motion system and upgraded sections (loads after style.css)
-    assets/js/main.js          settings, forms, reveals, video lightbox
-    assets/js/experience.js    animated scenes, sliders, 360-degree viewer (loads after main.js)
-    assets/js/blog.js          blog filter, search, contents list and share buttons (blog pages only)
-    assets/js/fleet.js         coach finder and cabin plans (Our Fleet only)
-    assets/video/              hero loop (large and small) and the short film behind the play button
-    assets/img/turn/           36 frames for the 360-degree coach viewer
-    assets/vendor/             Bootstrap CSS and JS bundle
-    assets/fonts/              Exo 2 variable font (SIL Open Font License)
-    assets/img/                WebP images, original artwork made for this project
+    asset/css/pages.css       styles for inner pages (loads last, not needed on the homepage)
+    asset/css/style.css       design tokens and section styles (all classes start with phx-)
+    asset/css/experience.css  film hero, motion system and upgraded sections (loads after style.css)
+    asset/js/main.js          settings, forms, reveals, video lightbox
+    asset/js/experience.js    animated scenes, sliders, 360-degree viewer (loads after main.js)
+    asset/js/blog.js          blog filter, search, contents list and share buttons (blog pages only)
+    asset/js/fleet.js         coach finder and cabin plans (Our Fleet only)
+    asset/video/              hero loop (large and small) and the short film behind the play button
+    asset/img/turn/           36 frames for the 360-degree coach viewer
+    asset/vendor/             Bootstrap CSS and JS bundle
+    asset/fonts/              Exo 2 variable font (SIL Open Font License)
+    asset/img/                WebP images, original artwork made for this project
 
 ## Going live
 
-Open `assets/js/main.js` and fill in the PHX settings at the top.
+Open `asset/js/main.js` and fill in the PHX settings at the top.
 
 | Setting | Effect once filled in |
 |---|---|
@@ -95,7 +95,7 @@ Search `index.html` for `TO CONFIRM`, `TBC` and `LOGO`.
 - Data center staff transport: the service page, its guide and About Us say the company already provides this service to data centers in the U.S. That comes from the client. Keep proof on file, and add a named example only with that customer's permission. Search for `CLIENT CLAIM`.
 - FAQs: Home, About Us, Contact Us, Locations and Our Fleet each have their own questions.
 - Blog: article text needs client approval. Facts were checked in December 2026 and each article lists its sources. Review the dated ones every year: the commuter benefit limit, the IRS mileage rate, museum hours and base access rules. FAQ answers and dates also appear in the JSON-LD in the head.
-- Service images are original illustrations. Swap any `assets/img/sv-*.webp` for approved photography at the same size.
+- Service images are original illustrations. Swap any `asset/img/sv-*.webp` for approved photography at the same size.
 - Partner logos: five slots, for genuine partners with permission.
 - FAQs on payment, cancellation, amenities and small groups. The same answers appear in the FAQPage JSON-LD in the head, so edit both.
 
@@ -105,7 +105,7 @@ Search `index.html` for `TO CONFIRM`, `TBC` and `LOGO`.
 - To remove a type, delete its `<!-- COACH TYPE -->` block, its row in the size table, its entry in the `phx-coach-data` JSON (the coach finder adjusts by itself), its line in the ItemList JSON-LD, and its card on the homepage. If it is named in Coach by Trip or the FAQs, edit those too.
 - Model names in the size table are examples only. Remove the last column if the client prefers.
 - No prices are shown anywhere on the page.
-- Coach images are original illustrations. Swap `assets/img/type-*.webp` for real photos with the same width and height.
+- Coach images are original illustrations. Swap `asset/img/type-*.webp` for real photos with the same width and height.
 
 ## Motion and performance
 
